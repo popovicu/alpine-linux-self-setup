@@ -1,0 +1,14 @@
+{
+  "arch": "x86_64",
+  "repos": [
+    "https://dl-cdn.alpinelinux.org/alpine/v3.21/main",
+    "https://dl-cdn.alpinelinux.org/alpine/v3.21/community"
+  ],
+  "packages": [
+    "alpine-keys",
+    "bash",
+    "clang",
+    "musl-dev",
+    "openrc"
+  ]
+}
