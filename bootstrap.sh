@@ -67,7 +67,7 @@ echo ">> work dir: $WORK"
 LISTING="https://dl-cdn.alpinelinux.org/alpine/latest-stable/main/x86_64/"
 echo ">> resolving apk-tools-static"
 echo "   listing: $LISTING"
-APK_FILE=$(curl -fsSL "$LISTING" | grep -oE 'apk-tools-static-[^"]*\.apk' | head -1)
+APK_FILE=$(set +o pipefail; curl -fsSL "$LISTING" | grep -oE 'apk-tools-static-[^"]*\.apk' | head -1)
 [ -n "$APK_FILE" ] || { echo "could not find apk-tools-static at $LISTING" >&2; exit 1; }
 echo "   found:   $APK_FILE"
 
